@@ -3,6 +3,9 @@
 A small, working web prototype that makes environmental action visible, accessible and traceable.
 Built for the AY Labs E-GOX demo challenge. **All projects, trees, people and organisations are fictional.**
 
+**Live demo:** https://egox-demo.netlify.app  
+Try a tree record directly: https://egox-demo.netlify.app/#/trees/EGX-T-0001
+
 ## What you can do
 
 | Feature | Where | What to try |
